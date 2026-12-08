@@ -1,0 +1,21 @@
+[package]
+name = "slope-py"
+description = "Private raw PyO3 extension slope._slope under the slope Python package"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+rust-version.workspace = true
+publish = false
+
+[lib]
+name = "_slope"
+crate-type = ["cdylib"]
+test = false
+doctest = false
+
+[dependencies]
+slope = { workspace = true }
+serde = { workspace = true }
+pyo3 = { workspace = true }
+pythonize = { workspace = true }

@@ -1,0 +1,35 @@
+[package]
+name = "slope-graphique"
+description = "slope graphique: the pixel-art interface of the slope slope-stability kernel"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+rust-version = "1.95"
+
+[lib]
+name = "slope_graphique"
+path = "src/lib.rs"
+
+[[bin]]
+name = "slope-graphique"
+path = "src/main.rs"
+
+[features]
+default = ["window"]
+window = ["dep:eframe", "dep:rfd"]
+
+[dependencies]
+slope = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+png = { workspace = true }
+eframe = { workspace = true, optional = true, features = ["glow", "x11", "clipboard"] }
+pdf-writer = { workspace = true }
+ttf-parser = { workspace = true }
+subsetter = { workspace = true }
+miniz_oxide = { workspace = true }
+rfd = { workspace = true, optional = true }
+
+[target.'cfg(unix)'.dependencies]
+libc = { workspace = true }

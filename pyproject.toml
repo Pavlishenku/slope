@@ -1,0 +1,27 @@
+[build-system]
+requires = ["maturin>=1.9.4,<2"]
+build-backend = "maturin"
+
+[project]
+name = "slope"
+description = "Slope stability: 2-D limit-equilibrium analysis of soil slopes (methods of slices)"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Anas Hafid" }]
+requires-python = ">=3.10"
+dependencies = ["numpy"]
+dynamic = ["version"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Rust",
+    "Topic :: Scientific/Engineering",
+    "Typing :: Typed",
+]
+
+[project.optional-dependencies]
+frames = ["pandas"]
+
+[tool.maturin]
+manifest-path = "crates/slope-py/Cargo.toml"
+python-source = "python"
+module-name = "slope._slope"

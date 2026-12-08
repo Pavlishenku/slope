@@ -1,0 +1,14 @@
+[package]
+name = "slope"
+description = "Slope-stability kernel: 2-D limit-equilibrium analysis of soil slopes"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true, features = ["float_roundtrip"] }
+thiserror = { workspace = true }
+rayon = { workspace = true }

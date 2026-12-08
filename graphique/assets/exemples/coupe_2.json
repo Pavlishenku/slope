@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "title": "Talus à trois sols",
+  "points": [
+    {
+      "id": 1,
+      "x": 30.0,
+      "z": 25.0
+    },
+    {
+      "id": 2,
+      "x": 40.0,
+      "z": 27.0
+    },
+    {
+      "id": 3,
+      "x": 50.0,
+      "z": 29.0
+    },
+    {
+      "id": 4,
+      "x": 54.0,
+      "z": 31.0
+    },
+    {
+      "id": 5,
+      "x": 70.0,
+      "z": 31.0
+    },
+    {
+      "id": 6,
+      "x": 70.0,
+      "z": 35.0
+    },
+    {
+      "id": 7,
+      "x": 50.0,
+      "z": 35.0
+    },
+    {
+      "id": 8,
+      "x": 52.0,
+      "z": 24.0
+    },
+    {
+      "id": 9,
+      "x": 70.0,
+      "z": 24.0
+    },
+    {
+      "id": 10,
+      "x": 20.0,
+      "z": 20.0
+    },
+    {
+      "id": 11,
+      "x": 70.0,
+      "z": 20.0
+    },
+    {
+      "id": 12,
+      "x": 20.0,
+      "z": 25.0
+    }
+  ],
+  "soils": [
+    {
+      "id": 1,
+      "name": "Sol 1",
+      "color": [
+        139,
+        148,
+        158
+      ],
+      "gamma": 19500.0,
+      "gamma_sat": null,
+      "strength": {
+        "kind": "mohr_coulomb",
+        "c": 0.0,
+        "phi": 0.6632251157578453
+      }
+    },
+    {
+      "id": 2,
+      "name": "Sol 2",
+      "color": [
+        139,
+        148,
+        158
+      ],
+      "gamma": 19500.0,
+      "gamma_sat": null,
+      "strength": {
+        "kind": "mohr_coulomb",
+        "c": 5300.0,
+        "phi": 0.4014257279586958
+      }
+    },
+    {
+      "id": 3,
+      "name": "Sol 3",
+      "color": [
+        139,
+        148,
+        158
+      ],
+      "gamma": 19500.0,
+      "gamma_sat": null,
+      "strength": {
+        "kind": "mohr_coulomb",
+        "c": 7200.0,
+        "phi": 0.3490658503988659
+      }
+    }
+  ],
+  "regions": [
+    {
+      "id": 1,
+      "soil": 1,
+      "points": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 2,
+      "soil": 2,
+      "points": [
+        2,
+        8,
+        9,
+        5,
+        4,
+        3
+      ]
+    },
+    {
+      "id": 3,
+      "soil": 3,
+      "points": [
+        10,
+        11,
+        9,
+        8,
+        2,
+        1,
+        12
+      ]
+    }
+  ],
+  "water_lines": [],
+  "reinforcements": [],
+  "situations": [
+    {
+      "id": 1,
+      "name": "Statique",
+      "kind": "durable",
+      "water": {
+        "phreatic": null,
+        "soils": []
+      },
+      "loads": [],
+      "seismic": null,
+      "factors": {
+        "name": "Caractéristique (FS)",
+        "gamma_c": 1.0,
+        "gamma_phi": 1.0,
+        "gamma_cu": 1.0,
+        "gamma_gamma": 1.0,
+        "gamma_g": 1.0,
+        "gamma_q": 1.0,
+        "gamma_r": 1.0,
+        "required": 1.0,
+        "gamma_reinforcement": 1.0
+      },
+      "inactive_reinforcements": []
+    }
+  ],
+  "calculation": {
+    "methods": [
+      "fellenius",
+      "bishop",
+      "janbu",
+      "spencer",
+      "morgenstern_price"
+    ],
+    "search": {
+      "kind": "circle",
+      "xc": 34.121,
+      "zc": 43.254,
+      "r": 18.781
+    },
+    "slices": {
+      "count": 50,
+      "function": "half_sine"
+    }
+  },
+  "gamma_w": 9810.0
+}
